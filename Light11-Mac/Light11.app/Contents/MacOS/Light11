@@ -1,0 +1,4 @@
+#!/bin/bash
+set -eu
+RES="$(cd "$(dirname "$0")/../Resources" && pwd -P)"
+exec /usr/bin/osascript "$RES/Launcher.applescript" "$RES"
