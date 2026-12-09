@@ -1,5 +1,5 @@
-# Light11 (v0.10.5)
-**Light11 is a free, lightweight toolkit that cleans up Windows 11 by removing bloatware and installing a fresh desktop style.** It makes your PC faster and more private.
+# Light11
+**Light11 is a free, lightweight tool to clean up Windows 11 by removing bloatware and installing a fresh desktop style.** It makes your PC faster and more private.
 
 ---
 
